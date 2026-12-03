@@ -1,0 +1,16 @@
+name: garnet-navigation
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: 2D A* grid, 3D tiled navmesh baking, funnel pathfinding, off-mesh links, dynamic obstacles, and crowd avoidance for Garnet
+
+dependencies:
+  garnet-content:
+    github: garnet-engine/content
+    branch: main
+  garnet-jobs:
+    github: garnet-engine/jobs
+    branch: main
+  garnet-math:
+    github: garnet-engine/math
+    branch: main
